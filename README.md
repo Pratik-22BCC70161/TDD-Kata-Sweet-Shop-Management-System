@@ -1,2 +1,12 @@
-# TDD-Kata-Sweet-Shop-Management-System
-A full-stack web application built with Node.js, TypeScript, PostgreSQL, Prisma, and React. It supports JWT-based authentication, role-based access (Admin/User), sweet and inventory management, purchasing, and search functionality, following RESTful design and TDD principles.
+## Sweet Shop Management System
+
+### Tech Stack
+Node.js, Express, PostgreSQL, Prisma, React
+
+### Setup
+cd backend && npm install
+cd frontend && npm install
+
+### My AI Usage
+I used ChatGPT to generate boilerplate code, test cases, and folder structure.
+All logic was reviewed and customized manually.
